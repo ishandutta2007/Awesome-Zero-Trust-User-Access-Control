@@ -1,6 +1,6 @@
 # Awesome-Zero-Trust-User-Access-Control
 
-# Top Zero Trust User Access Control Ecosystem
+## Top Zero Trust User Access Control Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Identity-Aware Access, ZTNA & BeyondCorp Architectures*  
