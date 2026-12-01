@@ -33,6 +33,7 @@ Whether you are evaluating commercial **SaaS Zero Trust Network Access (ZTNA)** 
 - [🛠️ Open-Source Zero Trust GitHub Projects](#open-source-projects)
 - [🧱 Reference Stacks for Self-Hosted Zero Trust](#reference-stacks)
 - [🤝 How to Contribute](#how-to-contribute)
+- [💖 Support](#support)
 - [📈 Star History](#star-history)
 - [⚠️ Disclaimer](#disclaimer)
 
@@ -114,6 +115,26 @@ The pure-play **Zero Trust Network Access (ZTNA)** market is estimated at **$1.6
 4. Submit a Pull Request with a brief explanation.
 
 ⭐ **Star this repository** if you find it useful!
+
+---
+
+<a id="support"></a>
+## 💖 Support
+
+Thank you for checking out **Awesome Zero Trust User Access Control**! Maintaining accurate pricing tiers, free-tier limits, and open-source project tracking takes ongoing effort.
+
+If this repository helped you evaluate a ZTNA platform or build a self-hosted zero trust stack, please consider supporting the project:
+
+- ⭐ **Star** this repository so more engineers and teams can discover it.
+- 🍴 **Fork** it to customize or contribute new tools and updates via Pull Requests.
+- 📣 **Share** it with your security, platform, DevOps, and homelab communities.
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007):
+
+<p align="left">
+  <a href="https://github.com/sponsors/ishandutta2007">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee%20%2F%20Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor ishandutta2007 on GitHub Sponsors" />
+  </a>
+</p>
 
 ---
 
